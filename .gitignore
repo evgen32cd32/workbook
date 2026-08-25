@@ -2,3 +2,5 @@ data/
 .vscode
 AoC/2025/bin/
 AoC/2025/obj/
+.DS_Store
+*.pdf
